@@ -4,6 +4,10 @@
 
 Portfolio website for **Daniel Ibitoye**, a web developer based in Abeokuta, Nigeria, building clean, responsive websites for businesses through WebMint Studio.
 
+## 📸 Preview
+
+[![WebMint Studio live website screenshot](https://s0.wp.com/mshots/v1/https%3A%2F%2Fwebmintstudiowebsitev2.vercel.app?w=1200)](https://webmintstudiowebsitev2.vercel.app/)
+
 ## 🛠️ Skills
 
 - HTML5 & CSS3
@@ -20,12 +24,7 @@ Portfolio website for **Daniel Ibitoye**, a web developer based in Abeokuta, Nig
 | BatiKash — Pay Bills · Invest · Shop | [batikash.org](https://batikash.org) |
 | YOTIM — Yinka Oladimeji Teaching and Impact Ministry | [yinkaoladimeji.org](https://yinkaoladimeji.org) |
 | The Mariyam's Ways Foundation | [mariyamswaysfoundation.org](https://mariyamswaysfoundation.org) |
-
-## 📸 Preview
-
-[![WebMint Studio live website screenshot](https://s0.wp.com/mshots/v1/https%3A%2F%2Fwebmintstudiowebsitev2.vercel.app?w=1200)](https://webmintstudiowebsitev2.vercel.app/)
-
-👉 **Live site:** [https://webmintstudiowebsitev2.vercel.app/](https://webmintstudiowebsitev2.vercel.app/)
+| Emiola Osifeso — Media Strategist Portfolio | [emiolaosifeso.com](https://emiolaosifeso.com) |
 
 ## 📁 Code in this repo
 
@@ -34,7 +33,6 @@ Portfolio website for **Daniel Ibitoye**, a web developer based in Abeokuta, Nig
 - `script.js` — mobile nav toggle, scroll-reveal animations, footer year
 
 > ⚠️ Honest note: the code in this repository is a starter/rebuild scaffold created for portfolio demonstration. It is **not** the full original production source code of the live website, which is not included here.
-| Emiola Osifeso — Media Strategist Portfolio | [emiolaosifeso.com](https://emiolaosifeso.com) |
 
 ## 📫 Contact
 
