@@ -1,2 +1,31 @@
-# webmint-studio-portfolio
-WebMint Studio — Daniel Ibitoye portfolio: websites, design and video. Live: https://webmintstudiowebsitev2.vercel.app
+# WebMint Studio — Daniel Ibitoye Portfolio
+
+🌐 **Live website:** [webmintstudiowebsitev2.vercel.app](https://webmintstudiowebsitev2.vercel.app/)
+
+Portfolio website for **Daniel Ibitoye**, a web developer based in Abeokuta, Nigeria, building clean, responsive websites for businesses through WebMint Studio.
+
+## 🛠️ Skills
+
+- HTML5 & CSS3
+- JavaScript
+- React
+- Responsive Web Design
+- Graphic Design & Video
+
+## 🚀 Selected Projects
+
+| Project | Live Site |
+| --- | --- |
+| Markex — Nigeria's Trusted Marketplace | [markexhub.com](https://markexhub.com) |
+| BatiKash — Pay Bills · Invest · Shop | [batikash.org](https://batikash.org) |
+| YOTIM — Yinka Oladimeji Teaching and Impact Ministry | [yinkaoladimeji.org](https://yinkaoladimeji.org) |
+| The Mariyam's Ways Foundation | [mariyamswaysfoundation.org](https://mariyamswaysfoundation.org) |
+| Emiola Osifeso — Media Strategist Portfolio | [emiolaosifeso.com](https://emiolaosifeso.com) |
+
+## 📫 Contact
+
+- 📧 Email: [danewitdaniel3@gmail.com](mailto:danewitdaniel3@gmail.com)
+- 📍 Location: Abeokuta, Nigeria
+- 💻 GitHub: [github.com/Danewit007](https://github.com/Danewit007)
+
+> Open to freelance projects, collaborations, and web development opportunities.
